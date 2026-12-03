@@ -1,15 +1,26 @@
-# Share-Alike
+
+# OSGeolive
 
 ## Question
 
-What does the term "Share-Alike" mean in Open Source licenses?
+What is OSgeoLive?
 
 ## Answer
 
-The term "Share-Alike" means that anything that is built based on 
-something with a "Share-Alike" license also has to be licensed
-under the same license.
+OSGeoLive is ready-to-use bootable operating system that comes  pre installed free open source GIS software.
 
-For example, a program that is created based on another program
-under the GNU GPL license must also be GNU GPL licensed.
+It can installed OSGeolive in virtual machine and uuse QGIS, POSTGIS and Geoserver with built-in map data..
+
+# OSGeo
+
+## Question
+
+What is OSGeo?
+
+## Answer
+
+OSGeo is the Open Source Geospatial Foundation. It supports open
+source geospatial software projects and runs the FOSS4G conference.
+
+For example, QGIS, GRASS GIS and MapServer are OSGeo projects.
 
