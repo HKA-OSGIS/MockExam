@@ -13,13 +13,17 @@ for the 2026/2027 Open Source GIS course at H-KA.
 
 * [Four Freedoms](freedoms.md)
 ## Topics from session 2
+
+* [Tiled Web Maps](tiled_web_maps.md)
+
 * [standard](standar.md)
 
 * [Standards](standard_2.md)
-* [Tiled Web Maps](tiled_web_maps.md)
+* [OSGeo Core Libraries](osgeo_core_libraries.md)
 
 
 * [Git-Remote](command_git_remote.md)
+
 
 ## Topics from session 3
 
