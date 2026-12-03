@@ -1,12 +1,12 @@
-# Tiled Web Maps
+# OSGeo Core Libraries
 
 ## Question
 
-What is tiled web map?
+What is GDAL/OGR in OSGeo and what is it used for?
 
 ## Answer
 
-A tiled web map is an interactive online map made of small square pieces(tiles) that load one by one as you move around or zoom in and out.
+GDAL/OGR is widely used open-source OSGeo software library for reading, writing and converting raster(GDAL) and vector(OGR) geospatial data formates.
 
-For example, openstreetmap or google map.
+For example, Converting a GeoTIFF raster to a PNG using gdal_translate or a shapefile to GeoJSON using ogr2ogr.
 
